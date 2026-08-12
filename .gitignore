@@ -28,6 +28,9 @@
 /yazı masası dört.jpg
 /yazı masası beş.jpg
 
+# Kitap kapağı orijinali (küçültülmüş kopya kitap-45-dakika.jpg yayınlanır)
+/assets/img/Kitap Kapağı.jpeg
+
 # Taslaklar — _drafts/ içindeki yazılar yayına GİTMEZ (yerelde durur).
 # Sadece README izlenir; taslak .html ve görselleri yok sayılır.
 _drafts/*
