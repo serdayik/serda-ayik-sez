@@ -64,6 +64,16 @@ img, .img-protect{
   content:"";position:absolute;inset:0;z-index:2;
   background:transparent;pointer-events:auto;
 }
+/* Tükenen ürün: görsele hafif filtre + ortada TÜKENDİ etiketi */
+.media.is-sold img{filter:grayscale(62%) brightness(.86);}
+.media.is-sold::before{content:"";position:absolute;inset:0;z-index:2;background:rgba(45,7,11,.20);pointer-events:none;}
+.sold-tag{
+  position:absolute;z-index:3;top:50%;left:50%;transform:translate(-50%,-50%);
+  font-family:var(--font-mono);text-transform:uppercase;letter-spacing:.16em;font-size:13px;
+  color:var(--color-cream-paper);background:var(--color-wine-maroon);
+  padding:9px 20px;border-radius:9999px;white-space:nowrap;pointer-events:none;
+  border:1px solid rgba(254,240,230,.55);
+}
 
 /* ---------- Mono etiketler / eyebrow ---------- */
 .eyebrow,.sub,.card-meta,.nav-links a,.btn,.badge,.back-link,.cat-card .count,.footer-note,.socials{
