@@ -74,6 +74,8 @@ img, .img-protect{
   padding:9px 20px;border-radius:9999px;white-space:nowrap;pointer-events:none;
   border:1px solid rgba(254,240,230,.55);
 }
+/* Atölye ürün görselleri büyük olduğundan etiket burada daha iri */
+.product .media .sold-tag{font-size:19px;letter-spacing:.18em;padding:12px 28px;}
 
 /* ---------- Mono etiketler / eyebrow ---------- */
 .eyebrow,.sub,.card-meta,.nav-links a,.btn,.badge,.back-link,.cat-card .count,.footer-note,.socials{
